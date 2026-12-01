@@ -1,1 +1,2 @@
-export { buildHTML } from './html-helper';
+export { buildHTML, buildDocument } from './html-helper';
+export type { BuildHTMLOptions, BuildDocumentOptions } from './html-helper';
